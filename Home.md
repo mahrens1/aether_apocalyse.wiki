@@ -7,3 +7,5 @@ Check out what's going on!
 [Theme](https://github.com/mahrens1/aether_apocalyse/wiki/Theme)
 
 [Areas](https://github.com/mahrens1/aether_apocalyse/wiki/Areas)
+
+[Enemies](https://github.com/mahrens1/aether_apocalyse/wiki/Enemies)
