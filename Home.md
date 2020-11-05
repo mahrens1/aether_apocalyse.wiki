@@ -3,3 +3,5 @@
 Check out what's going on!
 
 [Process Journal](https://github.com/mahrens1/aether_apocalyse/wiki/Process-Journal)
+
+[Theme](https://github.com/mahrens1/aether_apocalyse/wiki/Theme)
