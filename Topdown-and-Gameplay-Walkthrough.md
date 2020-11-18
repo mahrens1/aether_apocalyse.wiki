@@ -1,1 +1,1 @@
-[[https://github.com/mahrens1/aether_apocalyse/blob/main/Documents/house_walkthrough.pdf]]
+![](https://github.com/mahrens1/aether_apocalyse/blob/main/Documents/house_walkthrough.pdf)
