@@ -9,3 +9,5 @@ Check out what's going on!
 [Areas](https://github.com/mahrens1/aether_apocalyse/wiki/Areas)
 
 [Enemies](https://github.com/mahrens1/aether_apocalyse/wiki/Enemies)
+
+[Bubble Diagram](https://github.com/mahrens1/aether_apocalyse/wiki/Bubble-Diagram)
