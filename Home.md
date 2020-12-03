@@ -15,3 +15,5 @@ Check out what's going on!
 [Topdowns and Walkthroughs](https://github.com/mahrens1/aether_apocalyse/wiki/Topdown-and-Gameplay-Walkthrough)
 
 [Greybox](https://github.com/mahrens1/aether_apocalyse/wiki/Greybox)
+
+[Metrics](https://github.com/mahrens1/aether_apocalyse/wiki/Metrics)
