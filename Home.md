@@ -13,3 +13,5 @@ Check out what's going on!
 [Bubble Diagram](https://github.com/mahrens1/aether_apocalyse/wiki/Bubble-Diagram)
 
 [Topdowns and Walkthroughs](https://github.com/mahrens1/aether_apocalyse/wiki/Topdown-and-Gameplay-Walkthrough)
+
+[Greybox](https://github.com/mahrens1/aether_apocalyse/wiki/Greybox)
