@@ -4,4 +4,8 @@ For the past few days I have been working on the greybox. I sketched it out and 
 
 ***
 
+## December 15th 2020
 
+I've been working on the map for a few days now and really hammering down on some finer details. I got all the moveable parts working after struggling with it for a while. I was able to get lighting in, which took a lot of trial and error to get things right. There is a world light that acts like the sun casting shadows around the whole map. I was also able to get a skybox in to make it seem like dawn.
+
+***
