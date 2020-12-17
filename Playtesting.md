@@ -1,4 +1,4 @@
-#Playtest 1
+# Playtest 1
 
 In this playtesting session I am letting people test out the map with just some basic functions and no textures or lighting.
 
@@ -8,4 +8,4 @@ From this data I can see that the map was pretty enjoyable. Although there were 
 
 ***
 
-#Playtest 2
+# Playtest 2
